@@ -1,0 +1,7 @@
+Selenium\PageObjects\LandingPage.class
+Selenium\AbstractComponent\AbstractComponent.class
+Selenium\PageObjects\Cart.class
+Selenium\PageObjects\CheckOut.class
+Selenium\resources\ExtentReportsNG.class
+Selenium\PageObjects\FinalPageValidations.class
+Selenium\PageObjects\ProductCatelog.class

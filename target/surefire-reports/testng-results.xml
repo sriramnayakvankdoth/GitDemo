@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-06T23:25:13 IST" name="Suite" finished-at="2025-08-06T23:26:37 IST" duration-ms="84163">
+    <groups>
+    </groups>
+    <test started-at="2025-08-06T23:25:13 IST" name="Test" finished-at="2025-08-06T23:26:37 IST" duration-ms="84163">
+      <class name="Selenium.Test.SingleTest2">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:Selenium.Test.SingleTest2@5a5a729f]" started-at="2025-08-06T23:25:13 IST" name="launchApplication" finished-at="2025-08-06T23:25:37 IST" duration-ms="23639" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrder(java.lang.String,java.lang.String)[pri:0, instance:Selenium.Test.SingleTest2@5a5a729f]" started-at="2025-08-06T23:25:37 IST" name="submitOrder" data-provider="Credentials" finished-at="2025-08-06T23:25:50 IST" duration-ms="13411" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[www.srm10@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Sriram@12345]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:Selenium.Test.SingleTest2@5a5a729f]" started-at="2025-08-06T23:25:50 IST" name="launchApplication" finished-at="2025-08-06T23:25:58 IST" duration-ms="7887" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrder(java.lang.String,java.lang.String)[pri:0, instance:Selenium.Test.SingleTest2@5a5a729f]" started-at="2025-08-06T23:25:58 IST" name="submitOrder" data-provider="Credentials" finished-at="2025-08-06T23:26:14 IST" duration-ms="15923" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[www.srm10@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Sriram@12345]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:Selenium.Test.SingleTest2@5a5a729f]" started-at="2025-08-06T23:26:14 IST" name="launchApplication" finished-at="2025-08-06T23:26:25 IST" duration-ms="10370" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrder(java.lang.String,java.lang.String)[pri:0, instance:Selenium.Test.SingleTest2@5a5a729f]" started-at="2025-08-06T23:26:25 IST" name="submitOrder" data-provider="Credentials" finished-at="2025-08-06T23:26:37 IST" duration-ms="12771" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[www.srm10@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Sriram@12345]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+      </class> <!-- Selenium.Test.SingleTest2 -->
+      <class name="Selenium.Test.SingleTest">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:Selenium.Test.SingleTest@7a5ceedd]" started-at="2025-08-06T23:25:13 IST" name="launchApplication" finished-at="2025-08-06T23:25:34 IST" duration-ms="20821" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrder(java.lang.String,java.lang.String)[pri:0, instance:Selenium.Test.SingleTest@7a5ceedd]" started-at="2025-08-06T23:25:34 IST" name="submitOrder" data-provider="Credentials" finished-at="2025-08-06T23:25:50 IST" duration-ms="15945" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[www.srm10@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Sriram@12345]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:Selenium.Test.SingleTest@7a5ceedd]" started-at="2025-08-06T23:25:50 IST" name="launchApplication" finished-at="2025-08-06T23:25:58 IST" duration-ms="8227" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrder(java.lang.String,java.lang.String)[pri:0, instance:Selenium.Test.SingleTest@7a5ceedd]" started-at="2025-08-06T23:25:58 IST" name="submitOrder" data-provider="Credentials" finished-at="2025-08-06T23:26:14 IST" duration-ms="15842" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[www.srm10@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Sriram@12345]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:Selenium.Test.SingleTest@7a5ceedd]" started-at="2025-08-06T23:26:14 IST" name="launchApplication" finished-at="2025-08-06T23:26:22 IST" duration-ms="7946" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrder(java.lang.String,java.lang.String)[pri:0, instance:Selenium.Test.SingleTest@7a5ceedd]" started-at="2025-08-06T23:26:22 IST" name="submitOrder" data-provider="Credentials" finished-at="2025-08-06T23:26:36 IST" duration-ms="13565" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[www.srm10@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Sriram@12345]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+      </class> <!-- Selenium.Test.SingleTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

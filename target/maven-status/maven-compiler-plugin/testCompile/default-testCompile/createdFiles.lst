@@ -1,0 +1,6 @@
+Selenium\TestComponents\Listeners.class
+Selenium\TestComponents\Retry.class
+Selenium\Test\SingleTest.class
+Selenium\Test\SingleTest2.class
+Selenium\TestComponents\BaseTest.class
+Selenium\Test\Duplicate.class

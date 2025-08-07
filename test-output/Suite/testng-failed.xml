@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <listeners>
+    <listener class-name="Selenium.TestComponents.Listeners"/>
+  </listeners>
+  <test thread-count="5" parallel="methods" name="Test(failed)">
+    <classes>
+      <class name="Selenium.Test.SingleTest">
+        <methods>
+          <include name="submitOrder" invocation-numbers="0 2"/>
+          <include name="launchApplication"/>
+        </methods>
+      </class> <!-- Selenium.Test.SingleTest -->
+      <class name="Selenium.Test.SingleTest2">
+        <methods>
+          <include name="launchApplication"/>
+          <include name="submitOrder" invocation-numbers="0"/>
+        </methods>
+      </class> <!-- Selenium.Test.SingleTest2 -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
